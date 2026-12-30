@@ -313,7 +313,7 @@ export const EnquiryPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="flex items-start gap-2.5 rounded-xl border border-gold/25 bg-terracotta-tint/60 dark:bg-maroon-deep/50 p-4 text-xs leading-relaxed text-ivory-muted/85">
+          <div className="flex items-start gap-2.5 rounded-xl border border-gold/25 bg-jewel-tint dark:bg-maroon-deep/50 p-4 text-xs leading-relaxed text-ivory-muted/85">
             <Info className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
             <div className="space-y-1">
               <p className="font-semibold text-gold-light">{t.enquiry.whatsappEnglishNotice}</p>

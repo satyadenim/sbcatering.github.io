@@ -52,7 +52,7 @@ export const CartDrawer: React.FC = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="absolute inset-0 bg-[#061D1A]/70 backdrop-blur-sm"
+            className="absolute inset-0 bg-[#101827]/70 backdrop-blur-sm"
             onClick={() => setOpen(false)}
           />
 
@@ -65,7 +65,7 @@ export const CartDrawer: React.FC = () => {
           >
             <div className="flex items-center justify-between border-b border-charcoal-border/15 px-5 py-4">
               <div className="flex items-center gap-2.5">
-                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-maroon text-[#F2B89C]">
+                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-maroon text-[#E6C78B]">
                   <ShoppingBag className="h-4 w-4" />
                 </div>
                 <div>

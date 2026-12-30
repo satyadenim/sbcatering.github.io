@@ -36,7 +36,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   const copperMaterial = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#c86842', // Warm Terracotta Copper
+        color: '#E6C78B', // Warm Terracotta Copper
         metalness: 0.84,
         roughness: 0.26,
       }),
@@ -46,7 +46,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   const darkRimMaterial = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#8f472a', // Antique Burnished Bronze-Copper
+        color: '#B58F48', // Antique Burnished Bronze-Copper
         metalness: 0.9,
         roughness: 0.3,
       }),
@@ -75,7 +75,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
         {/* Subtle Inner Peacock Emerald Velvet Base */}
         <mesh position={[0, 0.058, 0]}>
           <cylinderGeometry args={[2.22, 2.22, 0.015, 64]} />
-          <meshStandardMaterial color="#0f4c45" metalness={0.28} roughness={0.65} />
+          <meshStandardMaterial color="#087F5B" metalness={0.28} roughness={0.65} />
         </mesh>
 
         {/* Raised Ornate Rim */}
@@ -175,7 +175,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
             size={2.6}
             speed={0.32}
             opacity={0.68}
-            color="#e59772"
+            color="#E6C78B"
             position={[0, 1.15, 0]}
           />
         )}
@@ -217,7 +217,7 @@ const StaticThaliFallback = () => (
       alt="Indian catering feast displayed in handcrafted copper and kansa vessels"
       className="h-full w-full object-cover opacity-85"
     />
-    <div className="absolute inset-0 bg-gradient-to-t from-[#082E2A] via-transparent to-transparent" />
+    <div className="absolute inset-0 bg-gradient-to-t from-[#101827] via-transparent to-transparent" />
   </div>
 );
 
@@ -247,8 +247,8 @@ export const RoyalThaliScene: React.FC<RoyalThaliSceneProps> = ({ paused = false
             castShadow
             color="#fff5eb"
           />
-          <pointLight position={[-4.5, 3, -3]} intensity={1.4} color="#288e7e" />
-          <pointLight position={[3, 2, -4]} intensity={1.1} color="#d97a52" />
+          <pointLight position={[-4.5, 3, -3]} intensity={1.4} color="#087F5B" />
+          <pointLight position={[3, 2, -4]} intensity={1.1} color="#E6C78B" />
           <directionalLight position={[0, 4, 5]} intensity={0.65} color="#fbf8f1" />
 
           <RoyalThaliModel paused={paused || hovered} />

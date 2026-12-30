@@ -110,7 +110,7 @@ export const ServicesPage: React.FC = () => {
                       'rounded-lg px-3.5 py-1.5 text-xs font-semibold transition',
                       active
                         ? 'bg-maroon text-[#FBF8F1] ring-1 ring-gold'
-                        : 'bg-gold text-white dark:text-[#0B1F1B] hover:bg-gold-light'
+                        : 'bg-gold text-[#101827] dark:text-[#0B1F1B] hover:bg-gold-light'
                     )}
                   >
                     {active ? '✓ Added' : '+ Add to Menu'}

@@ -47,13 +47,13 @@ export const DishCard: React.FC<DishCardProps> = ({
           alt={dish.name}
           className="h-full w-full transition-transform duration-500 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#082E2A]/60 via-transparent to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#101827]/60 via-transparent to-black/20" />
         <div className="absolute left-3 top-3">
           <DietaryBadge dietary={dish.dietary} jainOptionAvailable={dish.jainOptionAvailable} compact />
         </div>
         {dish.spiceLevel && (
           <div className="dish-photo-chip absolute right-3 top-3 inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-medium backdrop-blur-sm">
-            <Flame className="h-3 w-3 text-[#F2B89C]" />
+            <Flame className="h-3 w-3 text-[#E6C78B]" />
             {dish.spiceLevel}
           </div>
         )}
@@ -108,7 +108,7 @@ export const DishCard: React.FC<DishCardProps> = ({
             className={cn(
               'inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold tracking-wide transition-all',
               isSelected
-                ? 'bg-gold text-white hover:bg-gold-muted'
+                ? 'bg-gold text-[#101827] hover:bg-gold-muted'
                 : 'bg-maroon text-[#FBF8F1] hover:bg-maroon-rich'
             )}
           >

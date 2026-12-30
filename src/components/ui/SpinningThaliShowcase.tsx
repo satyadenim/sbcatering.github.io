@@ -16,14 +16,15 @@ interface ThaliHotspot {
 }
 
 const THALI_HOTSPOTS: ThaliHotspot[] = [
-  { id: 'biryani', name: 'Saffron Dum Biryani', portionHint: '200–250 g / person', x: 50, y: 50, size: 28 },
-  { id: 'paneer-butter-masala', name: 'Paneer Butter Masala', portionHint: '140 g / person', x: 30, y: 31, size: 20 },
-  { id: 'dal-makhani', name: 'Dal Makhani', portionHint: '130 g / person', x: 50, y: 20, size: 20 },
-  { id: 'palak-paneer', name: 'Palak Paneer', portionHint: '140 g / person', x: 70, y: 31, size: 20 },
-  { id: 'gulab-jamun', name: 'Gulab Jamun', portionHint: '80 g / person', x: 22, y: 50, size: 19 },
-  { id: 'raita', name: 'Fresh Raita', portionHint: '80 ml / person', x: 78, y: 50, size: 19 },
-  { id: 'garlic-naan', name: 'Butter Garlic Naan', portionHint: '90 g / person', x: 35, y: 74, size: 24 },
-  { id: 'papad', name: 'Masala Papad & Salad', portionHint: 'Complementary side', x: 63, y: 74, size: 20 },
+  { id: 'basmati-rice', name: 'Steamed Basmati Rice', portionHint: '150–180 g / person', x: 50, y: 47, size: 32 },
+  { id: 'paneer-curry', name: 'Paneer Tikka Masala', portionHint: '140 g / person', x: 30, y: 23, size: 22 },
+  { id: 'mint-curry', name: 'Palak / Herb Gravy', portionHint: '130 g / person', x: 53, y: 17, size: 20 },
+  { id: 'butter-masala', name: 'Shahi Butter Masala', portionHint: '140 g / person', x: 73, y: 25, size: 20 },
+  { id: 'saag-paneer', name: 'Matar / Saag Sabzi', portionHint: '130 g / person', x: 84, y: 43, size: 20 },
+  { id: 'kadhai-masala', name: 'Kadhai Signature Dish', portionHint: '140 g / person', x: 80, y: 66, size: 22 },
+  { id: 'royal-curry', name: 'Rich Festive Gravy', portionHint: '150 g / person', x: 54, y: 81, size: 25 },
+  { id: 'raita', name: 'Tadka Fresh Raita', portionHint: '80 ml / person', x: 27, y: 71, size: 22 },
+  { id: 'naan-stack', name: 'Tandoori Naan & Roti', portionHint: '90 g / person', x: 19, y: 41, size: 22 },
 ];
 
 interface SpinningThaliShowcaseProps {
@@ -37,7 +38,7 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
   const [hoveredThali, setHoveredThali] = useState(false);
   const [activeDish, setActiveDish] = useState<ThaliHotspot | null>(null);
 
-  const thaliSrc = resolvePublicAsset(businessConfig.customThaliImage || './images/royal-thali.webp');
+  const thaliSrc = resolvePublicAsset(businessConfig.customThaliImage || './images/royal-thali-v2.webp');
   const isSpinning = !paused && !hoveredThali && !reducedMotion;
 
   return (
@@ -47,15 +48,15 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
         className
       )}
     >
-      {/* Signature Jharokha Arch Courtyard Frame */}
+      {/* Signature Jharokha Arch Frame in Midnight Navy, Jewel Emerald & Champagne Gold */}
       <div className="courtyard-arch-frame relative flex w-full flex-col items-center px-5 pb-6 pt-8 sm:px-8 sm:pb-8 sm:pt-10">
         {/* Inner thin emerald hairline arch */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-2.5 rounded-b-xl rounded-t-full border border-emeraldCourtyard/15 dark:border-gold/15"
+          className="pointer-events-none absolute inset-2.5 rounded-b-xl rounded-t-full border border-[#087F5B]/25 dark:border-[#E6C78B]/20"
         />
 
-        {/* Circular Outer Terracotta Dotted Ring */}
+        {/* Circular Outer Champagne Gold Dotted Ring */}
         <div
           className="relative aspect-square w-full max-w-[430px] rounded-full p-2.5 sm:p-3.5"
           onMouseEnter={() => setHoveredThali(true)}
@@ -66,7 +67,13 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 rounded-full border border-dashed border-gold/45 animate-spin-ultra-slow"
+            className="pointer-events-none absolute inset-0 rounded-full border-2 border-dashed border-[#E6C78B]/75 animate-spin-ultra-slow"
+          />
+
+          {/* Subtle champagne metallic glow behind platter */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(230,199,139,0.28)_0%,rgba(8,127,91,0.12)_55%,transparent_76%)] blur-xl"
           />
 
           {/* Slowly Spinning Thali Disc */}
@@ -84,8 +91,8 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
             >
               <img
                 src={thaliSrc}
-                alt="Royal Indian Brass Thali filled with Biryani, Paneer Butter Masala, Dal Makhani, Palak Paneer, Gulab Jamun, Raita, and Garlic Naan"
-                className="h-full w-full select-none rounded-full object-contain drop-shadow-[0_24px_38px_rgba(8,46,42,0.42)] transition-all duration-500"
+                alt="Colorful Indian Thali platter with Basmati Rice, Paneer Curries, Green Herb Gravy, Raita, and Tandoori Naan"
+                className="h-full w-full select-none rounded-full object-contain shadow-[0_24px_46px_-10px_rgba(16,24,39,0.58)] ring-2 ring-[#E6C78B]/75 transition-all duration-500"
                 draggable={false}
               />
 
@@ -113,14 +120,14 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
                       className={cn(
                         'group absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition-all duration-300 focus-visible:outline-none',
                         isActive
-                          ? 'z-30 scale-[1.32] ring-2 ring-gold shadow-[0_0_22px_rgba(194,94,59,0.55)]'
-                          : 'z-10 hover:z-30 hover:scale-[1.28]'
+                          ? 'z-30 scale-[1.3] ring-2 ring-[#E6C78B] shadow-[0_0_24px_rgba(230,199,139,0.65)]'
+                          : 'z-10 hover:z-30 hover:scale-[1.26]'
                       )}
                     >
                       <span
                         aria-hidden="true"
                         className={cn(
-                          'pointer-events-none absolute inset-0 overflow-hidden rounded-full border-2 border-gold opacity-0 transition-opacity duration-300',
+                          'pointer-events-none absolute inset-0 overflow-hidden rounded-full border-2 border-[#E6C78B] opacity-0 transition-opacity duration-300',
                           isActive ? 'opacity-100' : 'group-hover:opacity-100'
                         )}
                         style={{
@@ -142,16 +149,16 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
           {activeDish ? (
             <Link
               to="/menu"
-              className="inline-flex items-center gap-2 rounded-lg border border-gold/55 bg-charcoal-card px-4 py-2 text-xs shadow-sm transition hover:border-gold"
+              className="inline-flex items-center gap-2 rounded-lg border border-[#E6C78B] bg-[#101827] px-4 py-2 text-xs text-white shadow-sm transition hover:bg-[#087F5B]"
             >
-              <Sparkles className="h-3.5 w-3.5 text-gold" />
-              <span className="font-semibold text-ivory">{activeDish.name}</span>
-              <span className="text-saffron font-medium">• {activeDish.portionHint}</span>
-              <ArrowRight className="h-3.5 w-3.5 text-gold" />
+              <Sparkles className="h-3.5 w-3.5 text-[#E6C78B]" />
+              <span className="font-semibold">{activeDish.name}</span>
+              <span className="font-medium text-[#E6C78B]">• {activeDish.portionHint}</span>
+              <ArrowRight className="h-3.5 w-3.5 text-[#E6C78B]" />
             </Link>
           ) : (
-            <div className="inline-flex items-center gap-2 rounded-lg border border-charcoal-border/20 bg-charcoal-card/90 px-3.5 py-2 text-[11px] font-medium text-ivory-muted">
-              <Sparkles className="h-3.5 w-3.5 text-gold" />
+            <div className="inline-flex items-center gap-2 rounded-lg border border-[#101827]/15 bg-white/95 px-3.5 py-2 text-[11px] font-medium text-[#101827] shadow-sm dark:border-[#E6C78B]/35 dark:bg-[#101827]/90 dark:text-[#F8F9FC]">
+              <Sparkles className="h-3.5 w-3.5 text-[#087F5B] dark:text-[#E6C78B]" />
               <span>Hover any dish on the Thali to zoom</span>
             </div>
           )}
@@ -161,7 +168,7 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
               type="button"
               onClick={() => setPaused((p) => !p)}
               aria-label={paused ? 'Resume thali rotation' : 'Pause thali rotation'}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-maroon/30 bg-maroon px-3.5 py-2 text-[11px] font-semibold text-[#FBF8F1] transition hover:bg-maroon-rich"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#087F5B] px-3.5 py-2 text-[11px] font-semibold text-white shadow-sm transition hover:bg-[#0B966C]"
             >
               {paused ? <Play className="h-3 w-3" /> : <Pause className="h-3 w-3" />}
               {paused ? t.hero.rotate : t.hero.pause}

@@ -92,7 +92,7 @@ export const BuilderPage: React.FC = () => {
                   className={cn(
                     'flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-medium transition',
                     active
-                      ? 'bg-gold text-white dark:text-[#0B1F1B] font-semibold'
+                      ? 'bg-gold text-[#101827] dark:text-[#0B1F1B] font-semibold'
                       : done
                         ? 'bg-maroon text-[#FBF8F1] hover:bg-maroon-rich'
                         : 'text-ivory-muted/70 hover:text-ivory'
@@ -248,7 +248,7 @@ export const BuilderPage: React.FC = () => {
                 onClick={() => setMenuMode('package')}
                 className={cn(
                   'rounded-lg px-5 py-2 text-xs font-semibold transition',
-                  menuMode === 'package' ? 'bg-gold text-white dark:text-[#0B1F1B]' : 'text-ivory-muted'
+                  menuMode === 'package' ? 'bg-gold text-[#101827] dark:text-[#0B1F1B]' : 'text-ivory-muted'
                 )}
               >
                 Catering Packages
@@ -258,7 +258,7 @@ export const BuilderPage: React.FC = () => {
                 onClick={() => setMenuMode('alacarte')}
                 className={cn(
                   'rounded-lg px-5 py-2 text-xs font-semibold transition',
-                  menuMode === 'alacarte' ? 'bg-gold text-white dark:text-[#0B1F1B]' : 'text-ivory-muted'
+                  menuMode === 'alacarte' ? 'bg-gold text-[#101827] dark:text-[#0B1F1B]' : 'text-ivory-muted'
                 )}
               >
                 À La Carte Selection
@@ -353,7 +353,7 @@ export const BuilderPage: React.FC = () => {
                         className={cn(
                           'rounded-lg border px-3.5 py-1.5 text-xs transition',
                           active
-                            ? 'border-gold bg-gold font-semibold text-white dark:text-[#0B1F1B]'
+                            ? 'border-gold bg-gold font-semibold text-[#101827]'
                             : 'border-gold/25 bg-charcoal-deep text-ivory-muted hover:border-gold/60'
                         )}
                       >
@@ -489,7 +489,7 @@ export const BuilderPage: React.FC = () => {
 
         {step === 7 && (
           <div className="py-6 text-center">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-lg border border-gold/40 bg-maroon text-[#F2B89C]">
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-lg border border-gold/40 bg-maroon text-[#E6C78B]">
               <Sparkles className="h-7 w-7" />
             </div>
             <h2 className="mt-5 font-display text-3xl font-semibold text-ivory">

@@ -5,8 +5,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Space-separated RGB vars ensure Tailwind opacity modifiers (/80, /95, etc.)
-        // work seamlessly in both Light (Porcelain Alabaster default) and Dark (Deep Pine Night) modes.
+        // Upgraded signature palette:
+        // #101827 (Midnight Slate Navy) | #087F5B (Jewel Emerald) | #E6C78B (Champagne Gold)
         charcoal: {
           DEFAULT: 'rgb(var(--bg-canvas-rgb) / <alpha-value>)',
           deep: 'rgb(var(--bg-deep-rgb) / <alpha-value>)',
@@ -15,21 +15,21 @@ export default {
           border: 'rgb(var(--border-subtle-rgb) / <alpha-value>)',
         },
         maroon: {
-          DEFAULT: '#0F4C45',
-          deep: '#082E2A',
-          rich: '#16685E',
-          soft: '#1F7D71',
+          DEFAULT: '#087F5B', // Jewel Emerald primary
+          deep: '#101827',    // Midnight Slate Navy anchor
+          rich: '#0B966C',
+          soft: '#12B886',
         },
         gold: {
-          DEFAULT: '#C25E3B',
-          light: '#E08B66',
-          muted: '#9D4829',
-          dim: '#73341D',
+          DEFAULT: '#E6C78B', // Luminous Champagne Gold
+          light: '#F3DEB0',
+          muted: '#B58F48',
+          dim: '#876830',
         },
         saffron: {
-          DEFAULT: '#247569',
-          warm: '#3B9486',
-          deep: '#18544B',
+          DEFAULT: '#087F5B',
+          warm: '#12B886',
+          deep: '#055B41',
         },
         ivory: {
           DEFAULT: 'rgb(var(--text-primary-rgb) / <alpha-value>)',
@@ -37,26 +37,24 @@ export default {
           muted: 'rgb(var(--text-muted-rgb) / <alpha-value>)',
         },
         ink: {
-          DEFAULT: '#152522',
-          muted: '#4A5F5A',
+          DEFAULT: '#101827',
+          muted: '#425064',
         },
-        emeraldCourtyard: {
-          DEFAULT: '#0F4C45',
-          dark: '#082E2A',
-          mid: '#16685E',
-          mist: '#E6EFEA',
-          soft: '#D3E3DC',
+        navy: {
+          DEFAULT: '#101827',
+          deep: '#0B111C',
+          card: '#18243A',
         },
-        terracotta: {
-          DEFAULT: '#C25E3B',
-          light: '#E08B66',
-          deep: '#964126',
-          tint: '#F9ECE6',
+        jewel: {
+          DEFAULT: '#087F5B',
+          deep: '#055B41',
+          bright: '#12B886',
+          tint: '#E8F3EE',
         },
-        porcelain: {
-          DEFAULT: '#FBF8F1',
-          linen: '#F2ECE0',
-          paper: '#FFFFFF',
+        champagne: {
+          DEFAULT: '#E6C78B',
+          light: '#F5E3BC',
+          deep: '#9A742E',
         },
       },
       fontFamily: {
@@ -65,24 +63,25 @@ export default {
         sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
       },
       boxShadow: {
-        royal: '0 22px 48px -22px rgba(8, 46, 42, 0.22), 0 0 0 1px rgba(15, 76, 69, 0.08)',
-        gold: '0 12px 26px -10px rgba(194, 94, 59, 0.36)',
-        ivory: '0 16px 36px -20px rgba(8, 46, 42, 0.14)',
-        courtyard: '0 30px 64px -26px rgba(8, 46, 42, 0.26)',
+        royal: '0 24px 52px -20px rgba(16, 24, 39, 0.28), 0 0 0 1px rgba(230, 199, 139, 0.25)',
+        gold: '0 14px 32px -12px rgba(230, 199, 139, 0.42)',
+        emerald: '0 14px 32px -10px rgba(8, 127, 91, 0.36)',
+        ivory: '0 16px 38px -20px rgba(16, 24, 39, 0.16)',
+        courtyard: '0 30px 64px -26px rgba(16, 24, 39, 0.28)',
       },
       backgroundImage: {
         'royal-radial':
-          'linear-gradient(150deg, var(--hero-start) 0%, var(--hero-mid) 58%, var(--hero-end) 100%)',
+          'linear-gradient(148deg, var(--hero-start) 0%, var(--hero-mid) 58%, var(--hero-end) 100%)',
         'gold-sheen':
-          'linear-gradient(120deg, #9D4829 0%, #C25E3B 34%, #EDA78A 54%, #C25E3B 74%, #7A351D 100%)',
+          'linear-gradient(120deg, #B58F48 0%, #E6C78B 36%, #FFF1CE 54%, #E6C78B 72%, #8F6D32 100%)',
         'emerald-band':
-          'radial-gradient(ellipse at 12% 0%, #196B60 0%, #0F4C45 54%, #072824 100%)',
+          'radial-gradient(ellipse at 14% 0%, #0A8F67 0%, #087F5B 42%, #101827 100%)',
       },
       animation: {
         'float-slow': 'floatSlow 7s ease-in-out infinite',
         'spin-ultra-slow': 'spin 72s linear infinite',
         'spin-thali': 'spin 48s linear infinite',
-        'logo-shine': 'logoShine 5s ease-in-out infinite',
+        'logo-shine': 'logoShine 4.2s ease-in-out infinite',
       },
       keyframes: {
         floatSlow: {
@@ -90,8 +89,8 @@ export default {
           '50%': { transform: 'translateY(-8px)' },
         },
         logoShine: {
-          '0%, 62%': { transform: 'translateX(-130%) skewX(-18deg)' },
-          '100%': { transform: 'translateX(190%) skewX(-18deg)' },
+          '0%, 55%': { transform: 'translateX(-140%) skewX(-20deg)' },
+          '100%': { transform: 'translateX(200%) skewX(-20deg)' },
         },
       },
     },

@@ -50,7 +50,7 @@ export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose 
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#061D1A]/75 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#101827]/75 p-4 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="dish-modal-title"
@@ -72,7 +72,7 @@ export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose 
         <div className="grid md:grid-cols-2">
           <div className="relative aspect-[4/3] md:aspect-auto md:min-h-[380px]">
             <SmartImage src={dish.image} alt={dish.name} className="h-full w-full" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#082E2A]/60 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#101827]/60 via-transparent to-transparent" />
           </div>
 
           <div className="flex flex-col justify-between p-6 sm:p-8">
@@ -151,7 +151,7 @@ export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose 
                 </div>
               </div>
 
-              <div className="mt-4 flex items-start gap-2 rounded-lg border border-gold/25 bg-terracotta-tint p-3 text-[11px] leading-relaxed text-ink-muted dark:bg-maroon-deep/50 dark:text-[#DCEBE5]">
+              <div className="mt-4 flex items-start gap-2 rounded-lg border border-gold/25 bg-jewel-tint p-3 text-[11px] leading-relaxed text-ink-muted dark:bg-maroon-deep/50 dark:text-[#DCEBE5]">
                 <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
                 <span>{dish.allergenNote ?? businessConfig.dietaryDisclaimer}</span>
               </div>

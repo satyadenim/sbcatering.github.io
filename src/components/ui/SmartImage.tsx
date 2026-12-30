@@ -21,7 +21,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({
     return (
       <div
         className={cn(
-          'flex flex-col items-center justify-center gap-2 bg-maroon-deep/80 p-4 text-[#F2B89C]',
+          'flex flex-col items-center justify-center gap-2 bg-maroon-deep/80 p-4 text-[#E6C78B]',
           className
         )}
         role="img"

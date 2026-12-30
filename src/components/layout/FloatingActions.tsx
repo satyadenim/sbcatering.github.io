@@ -24,7 +24,7 @@ export const FloatingActions: React.FC = () => {
           aria-label={`Open catering cart with ${totalCount} items`}
           className="flex items-center gap-2 rounded-lg border border-gold/55 bg-maroon px-4 py-2.5 text-xs font-semibold text-[#FBF8F1] shadow-royal transition hover:-translate-y-0.5 hover:bg-maroon-rich"
         >
-          <ShoppingBag className="h-4 w-4 text-[#F2B89C]" />
+          <ShoppingBag className="h-4 w-4 text-[#E6C78B]" />
           <span>{totalCount} Selected</span>
         </button>
       )}
@@ -33,7 +33,7 @@ export const FloatingActions: React.FC = () => {
         type="button"
         onClick={handleQuickWhatsApp}
         aria-label="Chat on WhatsApp for catering enquiries"
-        className="flex h-13 w-13 items-center justify-center rounded-xl border border-white/25 bg-[#0F4C45] p-3.5 text-white shadow-royal transition hover:-translate-y-0.5 hover:bg-[#C25E3B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+        className="flex h-13 w-13 items-center justify-center rounded-xl border border-[#E6C78B]/55 bg-[#087F5B] p-3.5 text-white shadow-royal transition hover:-translate-y-0.5 hover:bg-[#E6C78B] hover:text-[#101827] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
       >
         <MessageCircle className="h-6 w-6" />
       </button>

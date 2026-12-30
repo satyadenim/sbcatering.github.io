@@ -51,18 +51,18 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
   return (
     <div
       className={cn(
-        'rounded-xl border border-[#0F4C45]/20 bg-[#0A3530]/95 p-5 text-[#FBF8F1] shadow-courtyard backdrop-blur-sm sm:p-7',
+        'rounded-xl border border-[#E6C78B]/35 bg-[#101827]/92 p-5 text-[#F8F9FC] shadow-courtyard backdrop-blur-sm sm:p-7',
         compact && 'p-4 sm:p-5',
         className
       )}
     >
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-[#E08B66]/45 bg-[#12544C] text-[#F2B89C]">
+          <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-[#E6C78B]/45 bg-[#087F5B] text-[#E6C78B]">
             <Users className="h-5 w-5" />
           </div>
           <div>
-            <p className="font-ornament text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F2B89C]">
+            <p className="font-ornament text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E6C78B]">
               {t.meter.widgetLabel}
             </p>
             <p className="text-sm font-medium text-[#D6E7E0]">{scaleTier}</p>
@@ -75,7 +75,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
             onClick={() => handleAdjust(-step)}
             disabled={clamped <= minimumGuests}
             aria-label={`Decrease guests by ${step}`}
-            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#F2B89C]/35 bg-[#072622] text-[#F2B89C] transition hover:border-[#F2B89C] hover:bg-[#165E55] disabled:opacity-35"
+            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E6C78B]/35 bg-[#0B111C] text-[#E6C78B] transition hover:border-[#E6C78B] hover:bg-[#0B966C] disabled:opacity-35"
           >
             <Minus className="h-4 w-4" />
           </button>
@@ -91,7 +91,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
             step={step}
             value={clamped}
             onChange={handleInputChange}
-            className="w-24 rounded-lg border border-[#F2B89C]/45 bg-[#072622] px-3 py-2 text-center font-ornament text-2xl font-bold text-[#FBF8F1] focus:border-[#F2B89C] focus:outline-none focus:ring-2 focus:ring-[#E08B66]/40 sm:w-28"
+            className="w-24 rounded-lg border border-[#E6C78B]/45 bg-[#0B111C] px-3 py-2 text-center font-ornament text-2xl font-bold text-[#FBF8F1] focus:border-[#E6C78B] focus:outline-none focus:ring-2 focus:ring-[#E6C78B]/40 sm:w-28"
           />
 
           <button
@@ -99,7 +99,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
             onClick={() => handleAdjust(step)}
             disabled={clamped >= maximumGuests}
             aria-label={`Increase guests by ${step}`}
-            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#F2B89C]/35 bg-[#072622] text-[#F2B89C] transition hover:border-[#F2B89C] hover:bg-[#165E55] disabled:opacity-35"
+            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E6C78B]/35 bg-[#0B111C] text-[#E6C78B] transition hover:border-[#E6C78B] hover:bg-[#0B966C] disabled:opacity-35"
           >
             <Plus className="h-4 w-4" />
           </button>
@@ -113,7 +113,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
             const active = idx < activeBars;
             const ratio = idx / (TOTAL_BARS - 1);
             const barHeight = 26 + ratio * 74;
-            const barColor = ratio > 0.7 ? '#E08B66' : ratio > 0.35 ? '#70B8A8' : '#3B9486';
+            const barColor = ratio > 0.7 ? '#E6C78B' : ratio > 0.35 ? '#12B886' : '#087F5B';
             return (
               <div
                 key={idx}
@@ -132,7 +132,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
       <div className="relative mt-4">
         <div className="h-2 w-full overflow-hidden rounded-sm bg-white/15">
           <div
-            className="h-full rounded-sm bg-gradient-to-r from-[#3B9486] via-[#7DC4B5] to-[#E08B66] transition-all duration-150"
+            className="h-full rounded-sm bg-gradient-to-r from-[#087F5B] via-[#12B886] to-[#E6C78B] transition-all duration-150"
             style={{ width: `${Math.max(2, pct * 100)}%` }}
           />
         </div>
@@ -177,8 +177,8 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
               className={cn(
                 'rounded-lg border px-3 py-1 font-ornament text-xs font-semibold transition',
                 clamped === preset
-                  ? 'border-[#E08B66] bg-[#C25E3B] text-white'
-                  : 'border-white/20 bg-[#072622] text-[#DCEBE5] hover:border-[#E08B66] hover:text-[#F2B89C]'
+                  ? 'border-[#E6C78B] bg-[#E6C78B] text-[#101827] font-bold'
+                  : 'border-white/20 bg-[#0B111C] text-[#DCEBE5] hover:border-[#E6C78B] hover:text-[#E6C78B]'
               )}
             >
               {preset}

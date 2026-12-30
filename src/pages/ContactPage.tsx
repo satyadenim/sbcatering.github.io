@@ -110,7 +110,7 @@ export const ContactPage: React.FC = () => {
             </button>
             <Link
               to="/builder"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-maroon/35 px-6 py-3 text-sm font-semibold text-maroon dark:text-[#F2B89C] dark:border-[#E08B66]/45 transition hover:bg-maroon/10"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-maroon/35 px-6 py-3 text-sm font-semibold text-maroon dark:text-[#E6C78B] dark:border-[#E6C78B]/45 transition hover:bg-maroon/10"
             >
               {t.contact.buildFirst}
               <ArrowRight className="h-4 w-4" />

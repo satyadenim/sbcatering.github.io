@@ -130,7 +130,7 @@ export const MenuPage: React.FC = () => {
                 className={cn(
                   'rounded-lg border px-3.5 py-2 text-xs font-medium transition',
                   dietFilter === opt.id
-                    ? 'border-gold bg-gold font-semibold text-white dark:text-[#0B1F1B]'
+                    ? 'border-gold bg-gold font-semibold text-[#101827]'
                     : 'border-gold/25 bg-charcoal-deep text-ivory-muted hover:border-gold/60'
                 )}
               >

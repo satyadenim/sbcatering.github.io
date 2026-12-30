@@ -264,7 +264,7 @@ export const PackagesPage: React.FC = () => {
                           className={cn(
                             'rounded-lg border px-3 py-1.5 text-xs transition',
                             added
-                              ? 'border-gold bg-gold text-white dark:text-[#0B1F1B] font-semibold'
+                              ? 'border-gold bg-gold text-[#101827] dark:text-[#0B1F1B] font-semibold'
                               : 'border-gold/25 bg-charcoal-deep text-ivory-muted hover:border-gold/60'
                           )}
                         >

@@ -40,7 +40,7 @@ export const AboutPage: React.FC = () => {
           <p className="mt-4 text-sm leading-relaxed text-ivory-muted/85 sm:text-base">
             {t.about.ethosBody}
           </p>
-          <p className="mt-3 rounded-xl border border-gold/20 bg-terracotta-tint/60 dark:bg-maroon-deep/50 p-4 text-xs leading-relaxed text-ivory-muted/75">
+          <p className="mt-3 rounded-xl border border-gold/20 bg-jewel-tint dark:bg-maroon-deep/50 p-4 text-xs leading-relaxed text-ivory-muted/75">
             Editable placeholder section: replace this introduction with{' '}
             {businessConfig.brandName}&apos;s true story, chef team profile, and verified
             registrations inside <code className="text-gold-light">src/pages/AboutPage.tsx</code>{' '}
@@ -82,7 +82,7 @@ export const AboutPage: React.FC = () => {
           },
         ].map((item) => (
           <div key={item.title} className="royal-surface rounded-xl p-6">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-maroon text-[#F2B89C]">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-maroon text-[#E6C78B]">
               <item.icon className="h-5 w-5" />
             </div>
             <h3 className="mt-4 font-display text-xl font-semibold text-ivory">{item.title}</h3>

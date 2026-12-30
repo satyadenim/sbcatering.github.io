@@ -183,12 +183,12 @@ export const HomePage: React.FC = () => {
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-[#D5E6DF]">
             <span className="inline-flex items-center gap-1.5">
-              <Calculator className="h-3.5 w-3.5 text-[#F2B89C]" />
+              <Calculator className="h-3.5 w-3.5 text-[#E6C78B]" />
               {t.meter.sharingHint}
             </span>
             <Link
               to="/builder"
-              className="font-semibold text-[#F2B89C] underline decoration-[#F2B89C]/50 underline-offset-4 hover:text-white"
+              className="font-semibold text-[#E6C78B] underline decoration-[#E6C78B]/50 underline-offset-4 hover:text-white"
             >
               {t.meter.launchBuilder}
             </Link>
@@ -243,7 +243,7 @@ export const HomePage: React.FC = () => {
                 key={pkg.id}
                 className="royal-surface flex flex-col overflow-hidden rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-courtyard"
               >
-                {/* Top crisp emerald/terracotta editorial rule */}
+                {/* Top crisp emerald/champagne editorial rule */}
                 <div
                   className={cn(
                     'h-1.5 w-full',
@@ -252,7 +252,7 @@ export const HomePage: React.FC = () => {
                 />
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <SmartImage src={pkg.image} alt={pkg.name} className="h-full w-full" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#082E2A]/65 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#101827]/65 via-transparent to-transparent" />
                   <span className="dish-photo-chip absolute left-3.5 top-3.5 rounded-md border px-2.5 py-1 text-[11px] font-semibold backdrop-blur-sm">
                     {pkg.dietaryBadge}
                   </span>
@@ -335,10 +335,10 @@ export const HomePage: React.FC = () => {
                   alt={srv.title}
                   className="h-full w-full transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#041A17]/95 via-[#062420]/80 via-50% to-[#062420]/20" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#101827]/95 via-[#101827]/80 via-50% to-[#101827]/20" />
               </div>
               <div className="photo-overlay-keep-light absolute inset-x-0 bottom-0 p-6">
-                <span className="inline-block border-l-2 border-[#E08B66] pl-2.5 font-ornament text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F7C7AE]">
+                <span className="inline-block border-l-2 border-[#E6C78B] pl-2.5 font-ornament text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E6C78B]">
                   {srv.subtitle}
                 </span>
                 <h3 className="mt-2 font-display text-2xl font-semibold text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]">
@@ -393,7 +393,7 @@ export const HomePage: React.FC = () => {
           ].map((item) => (
             <div
               key={item.step}
-              className="rounded-xl border border-emeraldCourtyard/15 bg-charcoal-card p-6 shadow-ivory dark:border-gold/25"
+              className="rounded-xl border border-navy/15 bg-charcoal-card p-6 shadow-ivory dark:border-gold/25"
             >
               <div className="flex items-center justify-between border-b border-charcoal-border/10 pb-4">
                 <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-maroon text-[#FBF8F1]">

@@ -31,7 +31,7 @@ export const OrnamentalHeading: React.FC<OrnamentalHeadingProps> = ({
         <div
           className={cn(
             'mb-3 inline-flex items-center gap-2.5 font-ornament text-[11px] font-semibold uppercase tracking-[0.22em]',
-            light ? 'text-terracotta' : 'text-gold'
+            light ? 'text-gold' : 'text-gold'
           )}
         >
           <span className="h-2 w-2 rounded-[2px] bg-current opacity-85" aria-hidden="true" />
@@ -57,11 +57,11 @@ export const OrnamentalHeading: React.FC<OrnamentalHeadingProps> = ({
         )}
         aria-hidden="true"
       >
-        <span className={cn('h-[3px] w-10 rounded-sm', light ? 'bg-terracotta' : 'bg-gold')} />
+        <span className={cn('h-[3px] w-10 rounded-sm', light ? 'bg-gold' : 'bg-gold')} />
         <span
           className={cn(
             'h-[3px] w-2.5 rounded-sm',
-            light ? 'bg-emeraldCourtyard/60' : 'bg-saffron/70'
+            light ? 'bg-jewel/70' : 'bg-saffron/70'
           )}
         />
       </div>

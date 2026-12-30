@@ -51,10 +51,10 @@ export const Navbar: React.FC = () => {
           : 'border-charcoal-border/10 bg-charcoal/90 backdrop-blur-sm'
       )}
     >
-      {/* Top 3px architectural emerald & terracotta accent stripe */}
+      {/* Top 3px architectural emerald & champagne accent stripe */}
       <div
         aria-hidden="true"
-        className="h-[3px] w-full bg-[linear-gradient(90deg,#0F4C45_0%,#0F4C45_65%,#C25E3B_65%,#C25E3B_100%)]"
+        className="h-[3px] w-full bg-[linear-gradient(90deg,#101827_0%,#101827_34%,#087F5B_34%,#087F5B_72%,#E6C78B_72%,#E6C78B_100%)]"
       />
 
       <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
@@ -167,9 +167,9 @@ export const Navbar: React.FC = () => {
             aria-label={`Open catering cart with ${totalCount} items for ${guestCount} guests`}
             className="relative inline-flex h-9 items-center gap-2 rounded-lg bg-maroon px-3 text-xs font-semibold text-[#FBF8F1] transition hover:bg-maroon-rich"
           >
-            <ShoppingBag className="h-4 w-4 text-[#F2B89C]" />
+            <ShoppingBag className="h-4 w-4 text-[#E6C78B]" />
             <span className="hidden xl:inline">{t.nav.cart}</span>
-            <span className="inline-flex h-5 min-w-[20px] items-center justify-center rounded bg-gold px-1.5 text-[11px] font-bold text-white">
+            <span className="inline-flex h-5 min-w-[20px] items-center justify-center rounded bg-[#E6C78B] px-1.5 text-[11px] font-bold text-[#101827]">
               {totalCount}
             </span>
           </button>
