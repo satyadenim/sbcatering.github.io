@@ -1,0 +1,339 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* =====================================================================
+     DEFAULT LIGHT MODE — Heritage Courtyard Porcelain & Peacock Emerald
+     Sunlit Alabaster (#FBF8F1) | Emerald (#0F4C45) | Terracotta (#C25E3B)
+     ===================================================================== */
+  :root,
+  html.light {
+    --bg-canvas-rgb: 251 248 241;    /* #FBF8F1 Porcelain Alabaster */
+    --bg-deep-rgb: 244 239 229;      /* #F4EFE5 Warm Stone */
+    --bg-soft-rgb: 233 241 237;      /* #E9F1ED Sage Mist */
+    --bg-card-rgb: 255 255 255;      /* #FFFFFF Paper White */
+    --bg-linen-rgb: 242 236 224;     /* #F2ECE0 Sandstone Linen */
+    --border-subtle-rgb: 15 76 69;   /* #0F4C45 Peacock Emerald tint */
+    --text-primary-rgb: 21 37 34;    /* #152522 Deep Slate Ink */
+    --text-muted-rgb: 74 95 90;      /* #4A5F5A Eucalyptus Muted */
+    --hero-start: #fbf8f1;
+    --hero-mid: #f3efe4;
+    --hero-end: #e6efe9;
+    --color-emerald: #0f4c45;
+    --color-terracotta: #c25e3b;
+    --color-surface: #ffffff;
+    color-scheme: light;
+  }
+
+  /* =====================================================================
+     DARK MODE — Deep Pine Night & Brushed Copper
+     Obsidian Forest (#081715) | Botanical Slate (#0F2421) | Copper (#DF8A62)
+     ===================================================================== */
+  html.dark {
+    --bg-canvas-rgb: 8 23 21;        /* #081715 Deep Pine Night */
+    --bg-deep-rgb: 6 18 16;          /* #061210 Midnight Forest */
+    --bg-soft-rgb: 13 33 30;         /* #0D211E Pine Wash */
+    --bg-card-rgb: 16 40 36;         /* #102824 Botanical Card */
+    --bg-linen-rgb: 21 50 45;        /* #15322D Moss Slate */
+    --border-subtle-rgb: 224 139 102;/* #E08B66 Copper hairline */
+    --text-primary-rgb: 237 244 241; /* #EDF4F1 Seafoam Mist */
+    --text-muted-rgb: 173 196 189;   /* #ADC4BD Soft Sage */
+    --hero-start: #071614;
+    --hero-mid: #0c2622;
+    --hero-end: #091d1a;
+    --color-emerald: #1f7d71;
+    --color-terracotta: #e08b66;
+    --color-surface: #102824;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--bg-canvas-rgb));
+    color: rgb(var(--text-primary-rgb));
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: inherit;
+    color: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Fraunces', 'Noto Sans Devanagari', 'Noto Sans Telugu', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .font-ornament {
+    font-family: 'Space Grotesk', 'Noto Sans Devanagari', 'Noto Sans Telugu', sans-serif;
+  }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(194, 94, 59, 0.22) 18%,
+      rgba(194, 94, 59, 0.65) 50%,
+      rgba(194, 94, 59, 0.22) 82%,
+      transparent 100%
+    );
+  }
+
+  .royal-glass {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(15, 76, 69, 0.16);
+  }
+
+  html.dark .royal-glass {
+    background: rgba(13, 33, 30, 0.84);
+    border: 1px solid rgba(224, 139, 102, 0.26);
+  }
+
+  .royal-surface {
+    background: #ffffff;
+    border: 1px solid rgba(15, 76, 69, 0.14);
+    box-shadow: 0 18px 40px -24px rgba(8, 46, 42, 0.16);
+  }
+
+  html.dark .royal-surface {
+    background: linear-gradient(165deg, #122d29 0%, #0b1f1c 100%);
+    border: 1px solid rgba(224, 139, 102, 0.22);
+    box-shadow: 0 22px 48px -24px rgba(0, 0, 0, 0.72);
+  }
+
+  .ivory-panel {
+    background: linear-gradient(160deg, #e8f0ed 0%, #f2ece0 100%);
+    color: #152522;
+    border: 1px solid rgba(15, 76, 69, 0.16);
+  }
+
+  html.dark .ivory-panel {
+    background: linear-gradient(160deg, #0f2b27 0%, #0a1d1a 100%);
+    color: #edf4f1;
+    border: 1px solid rgba(224, 139, 102, 0.24);
+  }
+
+  /* Subtle architectural courtyard motif for hero band */
+  .courtyard-arch-frame {
+    border-radius: 999px 999px 1.25rem 1.25rem;
+    border: 1px solid rgba(194, 94, 59, 0.35);
+    background: radial-gradient(circle at 50% 38%, rgba(15, 76, 69, 0.14) 0%, rgba(194, 94, 59, 0.05) 58%, transparent 80%);
+  }
+
+  html.dark .courtyard-arch-frame {
+    border-color: rgba(224, 139, 102, 0.35);
+    background: radial-gradient(circle at 50% 38%, rgba(31, 125, 113, 0.28) 0%, rgba(224, 139, 102, 0.08) 58%, transparent 80%);
+  }
+
+  /* Primary Button — Deep Peacock Emerald architectural rectangle (not rounded-full pill!) */
+  .btn-royal-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#0F4C45] px-6 py-3 text-sm font-semibold tracking-wide text-[#FBF8F1] transition-all duration-200 hover:bg-[#16685E] hover:shadow-royal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C25E3B]/60 active:scale-[0.98];
+  }
+
+  html.dark .btn-royal-gold {
+    @apply bg-[#C25E3B] text-[#FFF8F2] hover:bg-[#D97450] hover:shadow-gold;
+  }
+
+  /* Secondary Outline Button — Crisp terracotta/emerald hairline */
+  .btn-royal-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-[#0F4C45]/35 bg-white/85 px-6 py-3 text-sm font-semibold tracking-wide text-[#0F4C45] transition-all duration-200 hover:border-[#C25E3B] hover:bg-[#F9ECE6] hover:text-[#964126] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C25E3B]/50 active:scale-[0.98];
+  }
+
+  html.dark .btn-royal-outline {
+    @apply border-[#E08B66]/45 bg-[#0D211E]/75 text-[#EDF4F1] hover:border-[#E08B66] hover:bg-[#153530] hover:text-[#F4B395];
+  }
+
+  /* Accent Button — Warm Terracotta */
+  .btn-royal-maroon {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#C25E3B] px-6 py-3 text-sm font-semibold tracking-wide text-white transition-all duration-200 hover:bg-[#9D4829] hover:shadow-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C45]/50 active:scale-[0.98];
+  }
+
+  .input-royal {
+    @apply w-full rounded-lg border border-[#0F4C45]/25 bg-white px-4 py-3 text-sm text-[#152522] placeholder:text-[#6E827D] transition-colors focus:border-[#0F4C45] focus:outline-none focus:ring-2 focus:ring-[#0F4C45]/20;
+  }
+
+  html.dark .input-royal {
+    @apply border-[#E08B66]/30 bg-[#091A17] text-[#EDF4F1] placeholder:text-[#86A39B] focus:border-[#E08B66] focus:ring-[#E08B66]/25 [color-scheme:dark];
+  }
+
+  select.input-royal option {
+    background-color: #fbf8f1;
+    color: #152522;
+  }
+
+  html.dark select.input-royal option {
+    background-color: #0b1f1c;
+    color: #edf4f1;
+  }
+
+  /* Signature Guest Volume Meter Range Input — Terracotta Knob */
+  input[type='range'].volume-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  input[type='range'].volume-slider::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 4px;
+    background: transparent;
+  }
+
+  input[type='range'].volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 26px;
+    width: 26px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f0ad8f 0%, #c25e3b 60%, #8f3b20 100%);
+    border: 2px solid #fbf8f1;
+    box-shadow: 0 0 0 4px rgba(194, 94, 59, 0.25), 0 6px 16px rgba(8, 46, 42, 0.45);
+    margin-top: -9px;
+    transition: transform 0.15s ease;
+  }
+
+  input[type='range'].volume-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.08);
+  }
+
+  input[type='range'].volume-slider::-moz-range-thumb {
+    height: 26px;
+    width: 26px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f0ad8f 0%, #c25e3b 60%, #8f3b20 100%);
+    border: 2px solid #fbf8f1;
+    box-shadow: 0 0 0 4px rgba(194, 94, 59, 0.25), 0 6px 16px rgba(8, 46, 42, 0.45);
+  }
+}
+
+/* =====================================================================
+   HIGH-CONTRAST HELPERS FOR OVERLAYS, ACTIVE PILLS & DARK BANDS
+   ===================================================================== */
+.photo-overlay-keep-light {
+  color: #fbf8f1 !important;
+}
+.photo-overlay-keep-light .text-gold,
+.photo-overlay-keep-light .text-gold-light {
+  color: #f3b597 !important;
+}
+.photo-overlay-keep-light .text-ivory-muted,
+.photo-overlay-keep-light .text-ivory-muted\/80 {
+  color: #dce7e2 !important;
+}
+
+/* Emerald statement band keeps crisp light text regardless of theme */
+.emerald-band-scope {
+  color: #fbf8f1;
+}
+.emerald-band-scope .text-ivory {
+  color: #fbf8f1 !important;
+}
+.emerald-band-scope .text-ivory-muted,
+.emerald-band-scope .text-ivory-muted\/75,
+.emerald-band-scope .text-ivory-muted\/70,
+.emerald-band-scope .text-ivory-muted\/60 {
+  color: #cfe0da !important;
+}
+.emerald-band-scope .text-gold,
+.emerald-band-scope .text-gold-light {
+  color: #f2b494 !important;
+}
+
+/* Solid dark emerald chips & cards always keep crisp light text */
+.bg-maroon,
+.bg-maroon\/65,
+.bg-maroon\/70,
+.bg-maroon\/80,
+.bg-maroon\/85 {
+  color: #fbf8f1;
+}
+.bg-maroon .text-gold-light,
+.bg-maroon\/65 .text-gold-light,
+.bg-maroon\/70 .text-gold-light {
+  color: #f4bea1;
+}
+
+/* Solid terracotta pills always keep crisp white text */
+.bg-gold {
+  color: #fffaf6;
+}
+html.dark .bg-gold {
+  color: #102420;
+}
+
+/* Keep dish badges crisp over food photos */
+.dish-photo-chip {
+  background-color: rgba(8, 38, 34, 0.86) !important;
+  color: #fbf8f1 !important;
+  border-color: rgba(240, 173, 143, 0.45) !important;
+}
+
+/* Dark-mode text contrast boost on terracotta labels */
+html.dark .text-gold {
+  color: #e49572;
+}
+html.dark .text-gold-light {
+  color: #f2b89c;
+}
+html.dark .text-saffron-warm {
+  color: #6bc4b5;
+}
+html.dark .text-ink {
+  color: #edf4f1;
+}
+html.dark .text-ink-muted {
+  color: #b7ccc5;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2ece0;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #071614;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8aa59e;
+  border-radius: 4px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #22544c;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c25e3b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

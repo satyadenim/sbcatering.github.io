@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satyadenim.github.io/sbcatering.github.io/sitemap.xml
